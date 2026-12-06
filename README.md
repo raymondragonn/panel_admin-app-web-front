@@ -4,12 +4,12 @@ An admin panel for a user with administrator permissions to create, update and d
 
 **Category:** Personal · Side project
 **Status:** Completed
-**Stack:** Angular 16 · TypeScript · SCSS · ngx-bootstrap · ngx-pagination
+**Stack:** Angular 16 · TypeScript · SCSS · ngx-bootstrap
 
 ## Features
 
 - Login and user registration against the API (`/login`, `/signup`).
-- Services/products list with pagination and filtering by category and name.
+- Services/products list loaded from the API, with a service layer that also supports lookups by category, name or slug.
 - Create and edit form for a service (name, category, price, description, information), and delete.
 - Auth guard (currently disabled on the admin route) and a 404 page.
 
