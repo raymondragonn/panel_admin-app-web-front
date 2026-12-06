@@ -1,27 +1,34 @@
-# PanelAdministrador
+# Panel-Administrador
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.15.
+An admin panel for a user with administrator permissions to create, update and delete services or products. It is an Angular front end that consumes a REST API.
 
-## Development server
+**Category:** Personal · Side project
+**Status:** Completed
+**Stack:** Angular 16 · TypeScript · SCSS · ngx-bootstrap · ngx-pagination
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Features
 
-## Code scaffolding
+- Login and user registration against the API (`/login`, `/signup`).
+- Services/products list with pagination and filtering by category and name.
+- Create and edit form for a service (name, category, price, description, information), and delete.
+- Auth guard (currently disabled on the admin route) and a 404 page.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Getting started
 
-## Build
+Requirements: Node.js, the Angular CLI 16 and the companion REST API running locally. The API base URL is `apiLocal` in `src/environments/environment.ts` (default `http://localhost:3000/api/v1`).
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```bash
+npm install
+npm start          # ng serve, http://localhost:4200
+npm run build      # production build into dist/
+```
 
-## Running unit tests
+## Routes
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+| Path | Screen |
+| --- | --- |
+| `/login` | Login |
+| `/register` | User registration |
+| `/admin` | Services/products list |
+| `/formulario` | New service |
+| `/formulario/:id` | Edit service |
